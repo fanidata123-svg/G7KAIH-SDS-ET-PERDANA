@@ -97,6 +97,12 @@
             animation: float 3s ease-in-out infinite;
         }
     </style>
+    <link rel="manifest" href="manifest.json">
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('sw.js');
+  }
+</script>
 </head>
 <body class="text-slate-800 min-h-screen flex flex-col">
 
